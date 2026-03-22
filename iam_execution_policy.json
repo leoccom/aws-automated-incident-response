@@ -1,0 +1,20 @@
+{
+	"Version": "2012-10-17",
+	"Statement": [
+		{
+			"Sid": "AllowNetworkACLUpdates",
+			"Effect": "Allow",
+			"Action": [
+				"ec2:CreateNetworkAclEntry",
+				"ec2:DescribeNetworkAcls"
+			],
+			"Resource": "*"
+		},
+		{
+			"Sid": "AllowSNSPublish",
+			"Effect": "Allow",
+			"Action": "sns:Publish",
+			"Resource": "arn:aws:sns:us-east-2:333458495449:GuardDuty-Threat-Alerts"
+		}
+	]
+}
